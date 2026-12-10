@@ -58,6 +58,7 @@ h2 { font-size: clamp(26px, 4vw, 36px); line-height: 1.4; margin: 0 0 12px; text
 .btn.teal { background: var(--teal); color: #fff; }
 .btn.line { border-color: var(--line); background: #fff; color: var(--ink); }
 .btn svg { width: 22px; height: 22px; flex: none; }
+.soon { margin: 12px 0 0; font-size: 14.5px; color: rgba(255,255,255,.75); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 22px 0 48px; font-size: 15px; color: rgba(255,255,255,.85); }
 .chips span::before { content: "✓ "; color: #F3DFAE; }
 .phone { border-radius: 38px; border: 10px solid #0E1F1E; background: #0E1F1E; box-shadow: 0 30px 60px rgba(0,0,0,.35); overflow: hidden; }
@@ -103,7 +104,7 @@ h2 { font-size: clamp(26px, 4vw, 36px); line-height: 1.4; margin: 0 0 12px; text
 
 /* sources */
 .trust { background: var(--teal-soft); }
-.trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.trust-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 820px; margin: 0 auto; }
 .trust .card { background: #fff; border-radius: 18px; padding: 22px; }
 .trust h3 { margin: 0 0 6px; font-size: 18px; color: var(--teal); }
 .trust p { margin: 0; color: var(--muted); font-size: 15.5px; }
@@ -162,6 +163,7 @@ footer .quran { font-size: 22px; color: var(--teal); }
           </a>
           <a class="btn ghost" href="#how">كيف يعمل؟</a>
         </div>
+        <p class="soon">قريبًا على Google Play بإذن الله، والآن يمكنك تحميل أحدث نسخة مباشرة.</p>
         <div class="chips"><span>مجاني</span><span>بلا إعلانات</span><span>بلا تسجيل حساب</span><span>القرآن كاملًا</span></div>
       </div>
       <div class="phone"><img src="img/01_mushaf_home.webp" alt="المصحف هو الصفحة الرئيسية في التطبيق" width="540" height="1169"></div>
@@ -271,7 +273,6 @@ footer .quran { font-size: 22px; color: var(--teal); }
     <div class="trust-grid">
       <div class="card"><h3>نص المصحف</h3><p>الرسم العثماني من مشروع تنزيل (Tanzil)، وكل آية تُقتبس داخل الرحلات تُطابَق آليًّا مع نص المصحف.</p></div>
       <div class="card"><h3>المعاني</h3><p>من التفسير الميسر (مجمع الملك فهد) والمختصر في التفسير، والتلاوة للشيخ محمود خليل الحصري.</p></div>
-      <div class="card"><h3>بأمانة</h3><p>رحلات التدبر في هذه النسخة تجريبية، وتخضع للمراجعة العلمية، وتصلك تحديثاتها تلقائيًا دون إعادة تثبيت.</p></div>
     </div>
   </div>
 </section>
@@ -280,15 +281,15 @@ footer .quran { font-size: 22px; color: var(--teal); }
   <div class="wrap">
     <img src="img/icon.png" alt="" width="96" height="96" style="margin:0 auto 14px;border-radius:24px">
     <h2>ابدأ رحلتك مع القرآن</h2>
-    <p class="lead">التطبيق مجاني بالكامل. متاح الآن لأجهزة أندرويد.</p>
+    <p class="lead">التطبيق مجاني بالكامل. نعمل على إتاحته في متجر Google Play قريبًا بإذن الله، وحتى ذلك الحين يمكنك تحميل أحدث نسخة لأندرويد مباشرة من هنا.</p>
     <div class="btns">
-      <a class="btn gold" href="https://github.com/amabufayed/tadabur-updates/releases/latest/download/yatadabbarun.apk">حمّل التطبيق لأندرويد</a>
+      <a class="btn gold" href="https://github.com/amabufayed/tadabur-updates/releases/latest/download/yatadabbarun.apk">حمّل أحدث نسخة لأندرويد</a>
       <button class="btn ghost" id="share" type="button">شارك الصفحة</button>
     </div>
     <details class="how">
       <summary>كيف أثبّت التطبيق؟</summary>
       <ol>
-        <li>اضغط «حمّل التطبيق لأندرويد» من هاتفك، وانتظر اكتمال التحميل.</li>
+        <li>اضغط «حمّل أحدث نسخة لأندرويد» من هاتفك، وانتظر اكتمال التحميل.</li>
         <li>افتح الملف المحمَّل (yatadabbarun.apk).</li>
         <li>إن ظهر تنبيه «مصادر غير معروفة» فاسمح للمتصفح بتثبيت التطبيقات، ثم اضغط «تثبيت».</li>
         <li>افتح «يتدبرون»، واضغط على أي آية لتبدأ.</li>
